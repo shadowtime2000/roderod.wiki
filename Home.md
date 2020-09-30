@@ -9,7 +9,7 @@ Storing data in `roderod` is a little harder than expected. All data you want st
 You can also use `{loc}` and `{val}` to get your current pointer and the value of that pointer.
 
 ### Changing The Pointer
-`up->25` will add 25 to the current pointer
-`down->25` will subtract 25 from the current pointer
-`move->545` will move to the 545 pointer
-`set->Amazing cool` will set the value for the pointer
+`up->25` will add 25 to the current pointer  
+`down->25` will subtract 25 from the current pointer  
+`move->545` will move to the 545 pointer  
+`set->Amazing cool` will set the value for the pointer  
