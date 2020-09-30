@@ -13,3 +13,6 @@ You can also use `{loc}` and `{val}` to get your current pointer and the value o
 `down->25` will subtract 25 from the current pointer  
 `move->545` will move to the 545 pointer  
 `set->Amazing cool` will set the value for the pointer  
+
+### Looping
+`loop->4->log->I am being looped->when at pointer {loc}` will run `log->I am being looped->when at pointer {loc}` 4 times.
